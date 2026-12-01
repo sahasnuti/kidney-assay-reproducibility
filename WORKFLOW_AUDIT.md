@@ -1,0 +1,5 @@
+# Research workflow audit
+
+Completed: versioned data acquisition and checksums, dated analysis plan, paired assay comparisons, patient-cluster uncertainty, nonoverlapping patient split for the recheck analysis, sensitivity thresholds, reproducible code, numerical and graphical results, cited claims and an author-review drafting handoff. Consensus supported focused discovery, and Scholar Sidekick checked citations. AI assistance is disclosed in the original report.
+
+Partial or pending: Perplexity was not used. The prior broad idea screening was not a formal, kidney-specific novelty review. The local analysis plan was dated before calculation but was not preregistered. The 52-draw threshold decomposition was added afterward and is exploratory. The patient holdout is internal. No independent external cohort, measured-GFR accuracy endpoint, or independent empirical negative control was tested. Institutional ethics wording, authorship, funding and disclosures need human review. PaperOrchestra inputs are ready. Manuscript generation and submission have not been verified.

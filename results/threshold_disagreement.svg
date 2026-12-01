@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-label="Assay disagreement counts: 108 creatinine only, 58 combined, six common.">
+<rect width="880" height="350" fill="white"/><g font-family="Arial,sans-serif" fill="#18272e">
+<text x="50" y="49" font-weight="700" font-size="26">Assay disagreement at an eGFR of 60</text>
+<text x="50" y="80" font-size="16" fill="#48616b">Paired Jaffé and enzymatic results across 3,043 draws</text>
+<text x="50" y="148" font-size="16">Creatinine only</text><text x="50" y="220" font-size="16">Creatinine + cystatin C</text>
+<rect x="250" y="121" width="408" height="42" fill="#235c73"/><rect x="658" y="121" width="24" height="42" fill="#68617a"/>
+<rect x="250" y="193" width="208" height="42" fill="#ab542e"/><rect x="458" y="193" width="24" height="42" fill="#68617a"/>
+<text x="693" y="148" font-size="16" font-weight="700">108 draws</text><text x="493" y="220" font-size="16" font-weight="700">58 draws</text>
+<text x="263" y="148" font-size="15" fill="white">102 unique to this equation</text>
+<text x="263" y="220" font-size="15" fill="white">52 unique to this equation</text>
+<rect x="250" y="271" width="14" height="14" fill="#68617a"/><text x="274" y="283" font-size="15">6 draws disagreed using both equations</text>
+<text x="50" y="325" font-size="14" fill="#48616b">Disagreement means the assay estimates fell on opposite sides of the same cutoff.</text></g></svg>

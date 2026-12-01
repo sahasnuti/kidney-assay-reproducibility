@@ -1,0 +1,174 @@
+{
+  "allDraws": 3047,
+  "allPatients": 1194,
+  "includedDraws": 3043,
+  "includedPatients": 1192,
+  "exclusions": {
+    "labs": 4
+  },
+  "training": {
+    "draws": 2064,
+    "patients": 834
+  },
+  "test": {
+    "draws": 979,
+    "patients": 358
+  },
+  "thresholds": [
+    {
+      "threshold": 60,
+      "cr": 108,
+      "combined": 58,
+      "both": 6,
+      "crOnly": 102,
+      "combinedOnly": 52,
+      "crJaffeBelow": 41,
+      "combinedJaffeBelow": 21
+    },
+    {
+      "threshold": 45,
+      "cr": 66,
+      "combined": 30,
+      "both": 3,
+      "crOnly": 63,
+      "combinedOnly": 27,
+      "crJaffeBelow": 28,
+      "combinedJaffeBelow": 11
+    },
+    {
+      "threshold": 30,
+      "cr": 36,
+      "combined": 26,
+      "both": 1,
+      "crOnly": 35,
+      "combinedOnly": 25,
+      "crJaffeBelow": 17,
+      "combinedJaffeBelow": 10
+    },
+    {
+      "threshold": 15,
+      "cr": 14,
+      "combined": 5,
+      "both": 1,
+      "crOnly": 13,
+      "combinedOnly": 4,
+      "crJaffeBelow": 5,
+      "combinedJaffeBelow": 3
+    }
+  ],
+  "primaryCI": [
+    -0.0254154448,
+    -0.0078384082
+  ],
+  "patientEqualWeightedDifference": -0.0235828458,
+  "firstDraw": {
+    "draws": 1191,
+    "cr": 51,
+    "combined": 19
+  },
+  "meanAbsoluteAssayEgfrGap": {
+    "cr": 4.2356144517,
+    "combined": 1.8644540269
+  },
+  "reflex": [
+    {
+      "rule": "published_55_65",
+      "training": {
+        "left": 5,
+        "right": 5,
+        "specimens": 2064,
+        "tests": 154,
+        "disagreements": 74,
+        "captured": 40,
+        "missed": 34
+      },
+      "test": {
+        "left": 5,
+        "right": 5,
+        "specimens": 979,
+        "tests": 68,
+        "disagreements": 34,
+        "captured": 20,
+        "missed": 14
+      },
+      "captureCI": [
+        0.4324324324,
+        0.7647058824
+      ],
+      "burdenCI": [
+        0.05,
+        0.0891393443
+      ]
+    },
+    {
+      "rule": "trained_asymmetric",
+      "training": {
+        "left": 7,
+        "right": 11,
+        "specimens": 2064,
+        "tests": 272,
+        "disagreements": 74,
+        "captured": 67,
+        "missed": 7
+      },
+      "test": {
+        "left": 7,
+        "right": 11,
+        "specimens": 979,
+        "tests": 130,
+        "disagreements": 34,
+        "captured": 30,
+        "missed": 4
+      },
+      "captureCI": [
+        0.7666666667,
+        0.9722222222
+      ],
+      "burdenCI": [
+        0.1003552398,
+        0.1669829222
+      ]
+    },
+    {
+      "rule": "trained_symmetric",
+      "training": {
+        "left": 11,
+        "right": 11,
+        "specimens": 2064,
+        "tests": 314,
+        "disagreements": 74,
+        "captured": 71,
+        "missed": 3
+      },
+      "test": {
+        "left": 11,
+        "right": 11,
+        "specimens": 979,
+        "tests": 157,
+        "disagreements": 34,
+        "captured": 32,
+        "missed": 2
+      },
+      "captureCI": [
+        0.8461538462,
+        1
+      ],
+      "burdenCI": [
+        0.1200850159,
+        0.2014537902
+      ]
+    }
+  ],
+  "exploratoryNewDisagreementsAt60": {
+    "draws": 52,
+    "patients": 44,
+    "initiallyBothBelow": 6,
+    "initiallyBothAtOrAbove": 46,
+    "gapShrank": 52,
+    "medianAssayGapCreatinineOnly": 6.8241949833,
+    "medianAssayGapCombined": 2.8893679234,
+    "medianMidpointDistanceCreatinineOnly": 17.7564387258,
+    "medianMidpointDistanceCombined": 0.5908262665,
+    "bothCombinedWithinFiveOfCutoff": 49
+  }
+}
